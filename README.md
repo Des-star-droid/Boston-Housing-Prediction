@@ -1,18 +1,18 @@
-# 🏠 Boston Housing Price Prediction
+# Boston Housing Price Prediction
 
 A machine learning web application that predicts median house values using **Gradient Boosting Regression** and an interactive **Streamlit** interface.
 
-##  Live Demo
+## Live Demo
 
-**Try the application:https://boston-housing-prediction-ajyuts9kujvq9cxygpukxw.streamlit.app/
+**Try the application:** [Boston Housing Price Predictor](https://boston-housing-prediction-ajyuts9kujvq9cxygpukxw.streamlit.app/)
 
-##  Project Overview
+## Project Overview
 
 This project uses machine learning to estimate median house values based on property and neighbourhood characteristics from the historical Boston Housing dataset.
 
 The project covers the complete machine learning workflow, including data preparation, exploratory analysis, model training, evaluation, model persistence, web application development, version control and cloud deployment.
 
-##  Features
+## Features
 
 - Interactive web-based prediction interface.
 - Gradient Boosting Regression model.
@@ -21,7 +21,7 @@ The project covers the complete machine learning workflow, including data prepar
 - Model evaluation and comparison.
 - Deployed using Streamlit Community Cloud.
 
-##  Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -35,7 +35,7 @@ The project covers the complete machine learning workflow, including data prepar
 | Jupyter Notebook | Model development |
 | Git & GitHub | Version control |
 
-##  Machine Learning Model
+# Machine Learning Model
 
 Several regression algorithms were evaluated:
 
@@ -72,13 +72,13 @@ The most influential features identified by the trained model were:
 
 These values represent the model's learned feature importance, not causal effects.
 
-##  Input Features
+## Input Features
 
 The application uses 13 features:
 
 `CRIM`, `ZN`, `INDUS`, `CHAS`, `NOX`, `RM`, `AGE`, `DIS`, `RAD`, `TAX`, `PTRATIO`, `B`, and `LSTAT`.
 
-##  Project Structure
+## Project Structure
 
 ```text
 Boston-Housing-Prediction/
@@ -102,7 +102,7 @@ Boston-Housing-Prediction/
 └── sample.ipynb
 ```
 
-##  Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the repository
 
@@ -142,11 +142,13 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-##  Deployment
+## Deployment
 
 The application is deployed using Streamlit Community Cloud and the source code is maintained on GitHub.
 
-##  Limitations and Responsible Use
+**Live application:** https://boston-housing-prediction-ajyuts9kujvq9cxygpukxw.streamlit.app/
+
+## Limitations and Responsible Use
 
 This project uses the historical Boston Housing dataset, which reflects housing conditions and socioeconomic variables from a particular historical context.
 
@@ -154,7 +156,7 @@ The dataset contains limitations and ethically problematic variables. Its predic
 
 The application is intended for educational and machine learning demonstration purposes only.
 
-##  Author
+## Author
 
 **Des-star-droid**
 
